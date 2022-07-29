@@ -1,9 +1,9 @@
 https://docs.docker.com/engine/reference/commandline/save/
 
 
-* Save one or more images to a tar archive (streamed to STDOUT by default)
+* Save an image to a tar.gz file using gzip
 ```
- docker save [OPTIONS] IMAGE [IMAGE...]
+  docker save myimage:latest | gzip > myimage_latest.tar.gz
 ``
 
 #!/bin/bash
