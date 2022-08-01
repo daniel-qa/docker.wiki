@@ -14,7 +14,7 @@ ENV VAR_B 6
 
 
 * ARG
-
+> ARG 可以在實際 build 時，再設定
 ```
 From resin/rpi-raspbian
 ARG NODE_VER
