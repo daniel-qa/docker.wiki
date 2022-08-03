@@ -44,3 +44,7 @@ sites-avaiable/default
  sudo serice nginx restart 
 ```
 
+***
+*設定檔 
+```/etc/nginx/conf.d/default.conf
+```
