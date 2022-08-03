@@ -1,4 +1,8 @@
 # 設定 Nginx Php-fpm
+*安裝php & php-fpm
+```
+ sudo apt-get install php7.2 php7.2-fpm 
+```
 
 * 設定nginx的default
 * /etc/nginx/sites-available/default  
