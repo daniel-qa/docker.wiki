@@ -43,4 +43,5 @@ sites-avaiable/default
 *設定檔 
 ```
 /etc/nginx/conf.d/default.conf
+/etc/nginx/sites-available/default
 ```
