@@ -5,7 +5,7 @@
 ```
 
 * 設定nginx的default
-* /etc/nginx/sites-available/default  
+> /etc/nginx/sites-available/default  
 * default
 ```
 server {
