@@ -1,4 +1,4 @@
-# 設定 Nginx Php-fpm
+# Nginx 設定 Php-fpm
 * 安裝php & php-fpm
 ```
  sudo apt-get install php7.2 php7.2-fpm 
