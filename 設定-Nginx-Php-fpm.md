@@ -2,6 +2,8 @@
 * 安裝php & php-fpm
 ```
  sudo apt-get install php7.2 php7.2-fpm 
+
+ sudo apt-get install php php-fpm   ( 使用預設設)
 ```
 
 * 設定nginx的default
