@@ -22,7 +22,9 @@ nginx 預設是後臺守護程式的形式執行， nginx -g "daemon off;" 以�
 
 再回到上文，為什麼此處指令碼中要加"nginx -g "daemon off;" 呢？
 
-If you add a custom CMD in the Dockerfile, be sure to include -g daemon off; in the CMD in order for nginx to stay in the foreground, so that Docker can track the process properly (otherwise your container will stop immediately after starting)!
+If you add a custom CMD in the Dockerfile, be sure to include -g daemon off;
+ in the CMD in order for nginx to stay in the foreground, so that Docker can track the process properly 
+(otherwise your container will stop immediately after starting)!
 
 CMD在執行的shell指令碼["sh", "replace_api_url.sh"]，實際上是啟動shell程式來執行，
 指令碼執行完，程式就會退出(此時nginx還是一攤死的物理檔案)，
