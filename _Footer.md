@@ -11,5 +11,5 @@
   * [Docker 建立 Nginx 基礎分享](https://github.com/daniel-qa/docker/blob/master/%E6%87%89%E7%94%A8%E6%9C%8D%E5%8B%99/Nginx/Docker%20%E5%BB%BA%E7%AB%8B%20Nginx%20%E5%9F%BA%E7%A4%8E%E5%88%86%E4%BA%AB.md)
   * [php-fpm 設定](https://github.com/daniel-qa/docker/wiki/Php-fpm-%E8%A8%AD%E5%AE%9A)
   * [Nginx 設定 php-fpm](https://github.com/daniel-qa/docker/wiki/Nginx-%E8%A8%AD%E5%AE%9A--Php-fpm)
-  * [daemon off 說明]()  
+  * [daemon off 說明](https://github.com/daniel-qa/docker/wiki/daemon-off-%E8%AA%AA%E6%98%8E)  
 * Php-fpm 
