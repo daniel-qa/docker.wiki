@@ -18,7 +18,10 @@ nginx 預設是後臺守護程式的形式執行， nginx -g "daemon off;" 以�
 
 必須有且僅有一個前臺程式，所以對nginx程式容器化，需要將nginx轉為前後程式( daemon off)。
 
-我們能順利執行docker run nginx，啟動容器並不退出，是因為[nginx的官方映象Dockerfile](https://github.com/nginxinc/docker-nginx/blob/master/Dockerfile-alpine.template) 已經指定 nginx -g "daemon off;"
+我們能順利執行docker run nginx，啟動容器並不退出，是因為
+[nginx的官方映象Dockerfile]
+(https://github.com/nginxinc/docker-nginx/blob/master/Dockerfile-alpine.template) 
+已經指定 nginx -g "daemon off;"
 
 再回到上文，為什麼此處指令碼中要加"nginx -g "daemon off;" 呢？
 
