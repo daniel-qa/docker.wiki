@@ -14,5 +14,5 @@
   * [daemon off 說明](https://github.com/daniel-qa/docker/wiki/daemon-off-%E8%AA%AA%E6%98%8E)  
 * Php-fpm 
   ```
-   docker run --name php-fpm -p 9000:9000 -v D:\docker\nginx\www:/var/www/ -d myclusterregistry.azurecr.io/sokcloud_php:7.4.24-fpm
+   docker run --name php-fpm -p 9000:9000 -v D:\docker\nginx\www:/var/www/ -d php:7.4.24-fpm
   ```
