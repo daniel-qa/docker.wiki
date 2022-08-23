@@ -13,8 +13,7 @@
   * [Nginx 設定 php-fpm](https://github.com/daniel-qa/docker/wiki/Nginx-%E8%A8%AD%E5%AE%9A--Php-fpm)
   * [daemon off 說明](https://github.com/daniel-qa/docker/wiki/daemon-off-%E8%AA%AA%E6%98%8E)  
 * Php-fpm 
-  ```
+```
    docker run --name php-fpm -p 9000:9000 -v D:\docker\nginx\www:/var/www/ -d php:7.4.24-fpm
-  ```
-
+```
 * [redis](https://github.com/daniel-qa/docker/blob/master/%E6%87%89%E7%94%A8%E6%9C%8D%E5%8B%99/redis/note.md)
