@@ -16,3 +16,5 @@
   ```
    docker run --name php-fpm -p 9000:9000 -v D:\docker\nginx\www:/var/www/ -d php:7.4.24-fpm
   ```
+
+* [redis](https://github.com/daniel-qa/docker/blob/master/%E6%87%89%E7%94%A8%E6%9C%8D%E5%8B%99/redis/note.md)
