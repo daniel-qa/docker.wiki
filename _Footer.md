@@ -4,7 +4,7 @@
 
 * [Dockerfile](https://github.com/daniel-qa/docker/wiki/Dockerfile)
 
-> * 增加使用者
+* 增加使用者
 
 ```
 # 基础镜像
