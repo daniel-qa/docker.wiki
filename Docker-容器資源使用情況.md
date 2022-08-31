@@ -18,10 +18,15 @@ $ docker stats
 $ docker stats --no-stream
 ```
 
-
 * 只输出指定的容器
 
 如果我们只想查看个别容器的资源使用情况，可以为 docker stats 命令显式的指定目标容器的名称或者是 ID：
 ```
 $ docker stats --no-stream registry 1493
+```
+
+
+* 查看 CPU 核心數
+```
+ grep -c ^processor /proc/cpuinfo
 ```
