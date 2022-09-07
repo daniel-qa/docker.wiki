@@ -10,4 +10,15 @@ https://andjey.info/how-to-install-nginx-and-php-7-4-on-debian-10/
 
 
 
+## 權限角色
+以下的設定，只有在 master  process 為 nginx 時，才需要
+(針對 web 資料夾的存取存取)
+如果 Master Process 的使用者為 root，則不需要再特別設定
+( root 具有最高權限)
 
+```
+# Add nginx to www-data group
+RUN sudo usermod -a -G www-data nginx
+# Change owner of directory to www-data
+RUN sudo chown -R www-data /var/www
+```
