@@ -1,6 +1,12 @@
 # Dockerfile
 
 * Docker ARG 與 ENV
+> ENV
+
+ENV是在build的時候，可以定義一些變數，讓後面指令在執行時候可以參考...
+
+> ARG
+ARG在build時候是可以從外部以--build-arg帶入的變數，讓build的動作可結合外部的指令給定一些建構時候所需的參數...
 
 ![](https://github.com/daniel-qa/docker/blob/master/PIC/docker_environment_build_args.png)
 
