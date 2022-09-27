@@ -2,7 +2,10 @@
 
 * Docker ARG 與 ENV
 > ENV
-
+```
+ENV NODE_VER=node-v5.9.1-linux-armv7l
+ADD ./${NODE_VER} /
+```
 ENV是在build的時候，可以定義一些變數，讓後面指令在執行時候可以參考...
 
 > ARG
