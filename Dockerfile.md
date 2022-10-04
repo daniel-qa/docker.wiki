@@ -42,3 +42,11 @@ CMD ["node"]
 ```
 docker build --build-arg NODE_VER=node-v5.9.0-linux-armv7l .
 ```
+
+* 改為使用 /bin/bash 的 shell 
+> 因 dockerfile build 預設使用 /bin/sh 的 shell
+```
+
+RUN /bin/bash -c "source ~/.bashrc"
+
+```
