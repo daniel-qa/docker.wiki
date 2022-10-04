@@ -4,6 +4,7 @@
 
 * [Dockerfile](https://github.com/daniel-qa/docker/wiki/Dockerfile)
 
+ > * [Install node in Dockerfile]()
 > * 增加使用者
 ```
 # 基础镜像
