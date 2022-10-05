@@ -8,7 +8,7 @@
 
 > * 增加使用者
 
-> * 重新Build  :   docker build --no-cache 
+> * 重新Build  :   **docker build --no-cache**
 ```
 # 基础镜像
 FROM ubuntu:16.04
