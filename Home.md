@@ -7,6 +7,8 @@
  > * [安裝 NVM ](https://github.com/daniel-qa/docker/wiki/Install-node-in-Dockerfile)
 
 > * 增加使用者
+
+> * 重新Build  :   docker build --no-cache 
 ```
 # 基础镜像
 FROM ubuntu:16.04
