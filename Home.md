@@ -11,6 +11,9 @@
 > * 重新Build  :   **docker build --no-cache**
 ```
 docker build -t=$(IMAGE):$(VERSION) --no-cache .
+
+docker build  -t sokcloud_debian_laravel:latest_1102  --no-cache .
+
 ```
 
 ```
