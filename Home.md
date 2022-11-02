@@ -10,6 +10,10 @@
 
 > * 重新Build  :   **docker build --no-cache**
 ```
+docker build -t=$(IMAGE):$(VERSION) --no-cache .
+```
+
+```
 # 基础镜像
 FROM ubuntu:16.04
 
