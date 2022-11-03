@@ -7,4 +7,5 @@ ADD [--chown=<user>:<group>] ["<src>",... "<dest>"]
 ```
 ADD web.tar /var/www
 
+ADD --chown=www-data:www-data web.tar /var/www
 ```
