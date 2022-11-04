@@ -14,3 +14,5 @@ ADD --chown=www-data:www-data web.tar /var/www
 ***
 
 ### 執行 nvm 命令
+
+npm config get prefix  # 获取当前设置的全局目录。
