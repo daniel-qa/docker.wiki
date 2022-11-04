@@ -17,3 +17,7 @@ ADD --chown=www-data:www-data web.tar /var/www
 ```
 npm config get prefix  # 获取当前设置的全局目录。
 ```
+通常會像這樣
+```
+/root/.nvm/versions/node/v16.13.0/bin/npm
+```
