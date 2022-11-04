@@ -13,4 +13,4 @@ ADD --chown=www-data:www-data web.tar /var/www
 
 ***
 
-### 執行 nmp 命令
+### 執行 nvm 命令
