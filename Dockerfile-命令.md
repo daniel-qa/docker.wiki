@@ -27,7 +27,7 @@ RUN . "$NVM_DIR/nvm.sh" && nvm use v${NODE_VERSION}
 RUN . "$NVM_DIR/nvm.sh" && nvm alias default v${NODE_VERSION}
 ENV PATH="/root/.nvm/versions/node/v${NODE_VERSION}/bin/:${PATH}"
 ```
-
+p.s 注意，nvm不是一个bash命令，它是一个别名。如果你依赖于$PATH，这可能会把你搞砸。
 
 ### 執行 nvm 命令
 在開發時，基於 Node 所開發的軟體越來越多，而有些軟體會因為每個用戶所安裝的 Node 版本不同造成無法正常被執行的情況，這時候我們就可以透過 nvm 來管理與版本切換。
