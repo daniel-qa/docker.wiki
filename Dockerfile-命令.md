@@ -14,7 +14,7 @@ ADD --chown=www-data:www-data web.tar /var/www
 
 
 ***
-#### 安裝 
+#### 安裝 NVM
 ```
 #ENV NODE_VERSION=16.13.0
 ENV NODE_VERSION=11.15.0
