@@ -41,5 +41,5 @@ npm config get prefix
 ```
 輸出通常會像這樣的位置
 ```
-/root/.nvm/versions/node/v16.13.0/bin/npm
+/root/.nvm/versions/node/v11.15.0/bin/npm
 ```
