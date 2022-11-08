@@ -9,9 +9,7 @@ ADD web.tar /var/www
 
 ADD --chown=www-data:www-data web.tar /var/www
 
-
 ```
-
 
 ***
 #### 安裝 NVM
