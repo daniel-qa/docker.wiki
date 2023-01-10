@@ -11,6 +11,16 @@ sudo apt install default-jdk -y
 
 
 
+***
+DEBIAN_FRONTEND这个环境变量, 如果设置为”noninteractive”，你就可以直接运行命令，而无需向用户请求输入。
+> 正确的做法 – 只为这个命令设置ENV变量
+```
+RUN DEBIAN_FRONTEND=noninteractive apt-get install -y python3
+```
+> 設置全域設定:不推薦的作法
+```
+ENV DEBIAN_FRONTEND=noninteractive
+```
 
 ## Docker ARG 與 ENV
 > ENV
