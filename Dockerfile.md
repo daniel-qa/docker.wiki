@@ -5,7 +5,7 @@
 ### Install JAVA
 
 ```
-FROM Ubuntu
+FROM ubuntu
 sudo apt install default-jdk -y
 ```
 
