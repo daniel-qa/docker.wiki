@@ -9,7 +9,7 @@ FROM ubuntu
 RUN DEBIAN_FRONTEND=noninteractive apt install default-jdk -y
 # RUN sudo apt install default-jdk -y
 ```
-
+* java -version
 
 
 ***
