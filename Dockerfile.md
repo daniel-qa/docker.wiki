@@ -1,6 +1,6 @@
 # Dockerfile
 
-## [Multi-Stage Build](https://github.com/daniel-qa/docker/tree/master/Multi-Stage%20Build)
+## [Multi-Stage Build](https://github.com/daniel-qa/docker/blob/master/Multi-Stage%20Build/Debian10_install_nginx_php-fpm)
 
 ## 安裝套件
 
