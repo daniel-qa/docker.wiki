@@ -13,6 +13,7 @@ sudo apt install default-jdk -y
 
 ***
 * DEBIAN_FRONTEND这个环境变量
+
  如果设置为”noninteractive”，你就可以直接运行命令，而无需向用户请求输入。
 > 正确的做法 – 只为这个命令设置ENV变量
 ```
