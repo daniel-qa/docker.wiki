@@ -3,8 +3,9 @@
 ## 安裝套件
 
 ### Install JAVA
+* Ubuntu
 ```
-
+sudo apt install default-jdk -y
 ```
 
 
