@@ -13,7 +13,7 @@
 
  > * [安裝 NVM ](https://github.com/daniel-qa/docker/wiki/Install-node-in-Dockerfile)
 
-> * 增加使用者
+> * [增加使用者](https://github.com/daniel-qa/docker/wiki/Dockerfile-%E5%A2%9E%E5%8A%A0%E4%BD%BF%E7%94%A8%E8%80%85)
 
 > * 重新Build  :   **docker build --no-cache**
 ```
