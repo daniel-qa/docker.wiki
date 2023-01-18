@@ -29,3 +29,7 @@ USER ${user}
 # RUN是构建时执行
 RUN echo "${user}" > world.txt
 ```
+* 改變密碼
+```
+RUN echo 'ubuntu:ubuntu' | chpasswd
+```
