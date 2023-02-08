@@ -1,3 +1,5 @@
+
+* 安裝 LTS 版本
 ```
 RUN sudo apt-get install curl
 RUN curl -sL https://deb.nodesource.com/setup_18.x | sudo -E bash -
