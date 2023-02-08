@@ -1,4 +1,12 @@
 ```
+RUN sudo apt-get install curl
+RUN curl -sL https://deb.nodesource.com/setup_18.x | sudo -E bash -
+RUN sudo apt-get install nodejs
+'''
+
+
+* 下面提供參考
+```
 ENV NODE_VERSION=16.13.0
 RUN apt install -y curl
 RUN curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.0/install.sh | bash
