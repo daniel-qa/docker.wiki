@@ -12,6 +12,8 @@
 * [Dockerfile](https://github.com/daniel-qa/docker/wiki/Dockerfile)
 
  > * [安裝 Node.js](https://github.com/daniel-qa/docker/wiki/Install-Node.js-in-Dockerfile)
+ 
+ > * [加入環境變數](https://github.com/daniel-qa/docker/wiki/Install-Node.js-in-Dockerfile)
 
 > * [增加使用者](https://github.com/daniel-qa/docker/wiki/Dockerfile-%E5%A2%9E%E5%8A%A0%E4%BD%BF%E7%94%A8%E8%80%85)
 
