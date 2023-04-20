@@ -4,7 +4,17 @@
 ```
 docker run -it --name mynginx -p 80:80  debian_laravel:latest  /start.sh
 ```
-* -it 才能 keep 住
+> -it 才能 keep 住
+
+* start.sh
+```
+!/bin/bash
+service nginx start
+/etc/init.d/php7.4-fpm start
+/bin/bash
+```
+
+
 ```
  docker run -a stdin -a stdout -i -t ubuntu /bin/bash
  docker run -a stdin -a stdout -a stderr ubuntu /bin/ls
