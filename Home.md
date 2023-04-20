@@ -2,6 +2,10 @@
 
 ### Docker run
 ```
+docker run -it --name mynginx -p 80:80  debian_laravel:latest  /start.sh
+```
+* -it 才能 keep 住
+```
  docker run -a stdin -a stdout -i -t ubuntu /bin/bash
  docker run -a stdin -a stdout -a stderr ubuntu /bin/ls
 ```
