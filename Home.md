@@ -1,5 +1,11 @@
 * [https://docs.docker.com/reference/](https://docs.docker.com/reference/)
 
+* Docker run
+```
+ docker run -a stdin -a stdout -i -t ubuntu /bin/bash
+ docker run -a stdin -a stdout -a stderr ubuntu /bin/ls
+```
+
 ## [Docker 網路](https://github.com/daniel-qa/docker/wiki/Docker-%E7%B6%B2%E8%B7%AF)
 
 ## [Dockerfile](https://github.com/daniel-qa/docker/wiki/Dockerfile)
