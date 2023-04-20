@@ -1,6 +1,7 @@
 * [https://docs.docker.com/reference/](https://docs.docker.com/reference/)
 
 ### Docker run
+*範例 1
 ```
 docker run -it --name mynginx -p 80:80  debian_laravel:latest  /start.sh
 ```
@@ -14,7 +15,7 @@ service nginx start
 /bin/bash
 ```
 
-
+*範例 2
 ```
  docker run -a stdin -a stdout -i -t ubuntu /bin/bash
  docker run -a stdin -a stdout -a stderr ubuntu /bin/ls
