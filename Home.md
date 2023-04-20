@@ -9,7 +9,7 @@ docker run -it --name mynginx -p 80:80  debian_laravel:latest  /start.sh
 
 * start.sh
 ```
-!/bin/bash
+#!/bin/bash
 service nginx start
 /etc/init.d/php7.4-fpm start
 /bin/bash
