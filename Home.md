@@ -1,7 +1,10 @@
 * [https://docs.docker.com/reference/](https://docs.docker.com/reference/)
 
 ### Docker run
-*範例 1
+* 範例 1 
+
+Host port: Container port
+
 ```
 docker run -it --name mynginx -p 80:80  debian_laravel:latest  /start.sh
 ```
