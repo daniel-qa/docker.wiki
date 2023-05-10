@@ -11,6 +11,17 @@ Docker Network 支援多種網路模式，包括：
 除了這些模式之外，Docker Network 還支援**自定義網路**，可以根據需求創建自己的網路配置。可以指定子網路、IP 範圍、網路驅動程式等，以滿足特定應用的需求。
 
 
+使用 docker network create 命令創建一個自定義網路，並指定網路的名稱和參數。例如：
+```
+docker network create --subnet=172.18.0.0/16 mynetwork
+```
+在運行容器時，使用 --network 參數將容器連接到剛創建的自定義網路。例如：
+
+```
+docker run --network=mynetwork mycontainer
+```
+透過這些步驟，您可以建立一個自定義的網路環境，
+
 
 ***
 
